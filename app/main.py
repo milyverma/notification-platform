@@ -1,9 +1,10 @@
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI, Depends, HTTPException
 from pydantic import BaseModel
 from .database import Notification, get_db
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 from http import HTTPStatus
+from sqlalchemy.exc import SQLAlchemyError
 
 
 
@@ -29,8 +30,12 @@ def home():
 @app.post("/notifications", response_model = NotificationResponse, status_code= HTTPStatus.CREATED)
 def create_notification(notification: NotificationCreate, db: Session=Depends(get_db)):
     notification_row = Notification(recipient=notification.recipient, message=notification.message, status="Pending")
-    db.add(notification_row)
-    db.commit()
+    try:
+        db.add(notification_row)
+        db.commit()
+    except SQLAlchemyError:
+        db.rollback()
+        raise
     return notification_row
 
 @app.get("/notifications", response_model= list[NotificationResponse])
