@@ -1,16 +1,16 @@
-from fastapi import FastAPI, Depends, HTTPException
+from fastapi import FastAPI, Depends
+from starlette.responses import JSONResponse
 from app.schemas.notification import NotificationCreate, NotificationResponse
-from app import logging_config
 from app.database import get_db
+from app.services import notification_service
+from app.exceptions import NotificationCreationError, NotificationConflictError
 from sqlalchemy.orm import Session
 from http import HTTPStatus
-from sqlalchemy.exc import SQLAlchemyError, IntegrityError
-import logging
-from app.services import notification_service
+
+
 
 app = FastAPI()
 
-logger = logging.getLogger(__name__)
 
 @app.get("/")
 def home():
@@ -18,12 +18,7 @@ def home():
 
 @app.post("/notifications", response_model = NotificationResponse, status_code= HTTPStatus.CREATED)
 def create_notification(notification: NotificationCreate, db: Session=Depends(get_db)):
-    try:
-        notification_row = notification_service.create_notification(notification, db)
-    except IntegrityError:
-        raise HTTPException(status_code=HTTPStatus.CONFLICT, detail="Notification couldn’t be created because of a conflict.")
-    except SQLAlchemyError:
-        raise HTTPException(status_code=HTTPStatus.INTERNAL_SERVER_ERROR, detail="Unable to create notification due to an unexpected error.")
+    notification_row = notification_service.create_notification(notification, db)
     return notification_row
 
 @app.get("/notifications", response_model= list[NotificationResponse])
@@ -31,3 +26,12 @@ def get_notifications(db: Session = Depends(get_db)):
     notifications = notification_service.get_notifications(db)
     return notifications
 
+''' exception handler decorator automatically catches this exception when it reaches the API layer 
+& this function converts it to an HTTP Response'''
+@app.exception_handler(NotificationConflictError)
+def notification_conflict_handler(request,exc):
+    return JSONResponse(status_code=HTTPStatus.CONFLICT, content = {"detail": "Notification cannot be created because of a conflict."})
+
+@app.exception_handler(NotificationCreationError)
+def notification_creation_handler(request,exc):
+    return JSONResponse(status_code=HTTPStatus.INTERNAL_SERVER_ERROR, content = {"detail": "Notification cannot be created because of an unknown error."})

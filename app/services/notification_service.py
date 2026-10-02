@@ -5,6 +5,7 @@ from app.schemas.notification import NotificationCreate
 from app.models.notification import Notification
 import logging
 from app import logging_config
+from app.exceptions import NotificationConflictError, NotificationCreationError
 
 
 logger = logging.getLogger(__name__)
@@ -14,16 +15,16 @@ def create_notification(notification: NotificationCreate, db: Session):
     try:
         db.add(notification_row)
         db.commit()
-    #error due to duplicate primary keys.
+    # Database integrity violation
     except IntegrityError:
         db.rollback()
         logger.exception("Notification couldn't be created due to integrity error!")
-        raise
+        raise NotificationConflictError()
     #Any other error
     except SQLAlchemyError:
         db.rollback()
         logger.exception("Notification couldn't be created due to an unexpected error!")
-        raise
+        raise NotificationCreationError()
     return notification_row
 
 

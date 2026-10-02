@@ -1,6 +1,5 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, Session, declarative_base
-from fastapi import Depends
 
 
 DATABASE_URL = "sqlite:///./notification.db"
