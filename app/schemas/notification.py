@@ -8,6 +8,7 @@ class NotificationCreate(BaseModel):
 
 ''' Pydantic model for response '''
 class NotificationResponse(BaseModel):
+    id: int
     recipient: str
     message: str
     status: str

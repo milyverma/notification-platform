@@ -1,8 +1,9 @@
 import logging
+from app.config import settings
 
 
 root_logger = logging.getLogger()
-root_logger.setLevel(logging.DEBUG)
+root_logger.setLevel(settings.log_level)
 
 file_handler = logging.FileHandler("notification.log", 'a')
 file_format = logging.Formatter("%(asctime)s - %(levelname)s - %(filename)s - %(message)s")
