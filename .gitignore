@@ -1,4 +1,5 @@
 notification.db
+notification.log
 .venv/
 .idea/
 __pycache__/
