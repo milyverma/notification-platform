@@ -123,3 +123,1490 @@ sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed
 [parameters: (20, 'mily@test.com', 'Testing to test logging in case of exception info added', 'Pending')]
 (Background on this error at: https://sqlalche.me/e/20/gkpj)
 2026-10-03 17:09:47,225 - INFO - notification_service.py - Row added successfully!
+2026-10-04 22:07:37,262 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-04 22:13:00,398 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-04 22:16:09,841 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:16:06,429 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:17:02,609 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:19:12,850 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:19:12,852 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: ('database failure', <class 'Exception'>)
+2026-10-05 18:20:23,682 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:20:23,685 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: ('database failure', <class 'Exception'>)
+2026-10-05 18:23:37,689 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:23:37,691 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: ('database failure', <class 'Exception'>)
+2026-10-05 18:26:14,315 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:26:14,317 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-05 18:32:36,551 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:32:36,553 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-05 18:33:56,012 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 18:33:56,014 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-05 19:02:36,437 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 19:02:36,440 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-05 19:23:35,467 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-05 19:23:35,470 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 15:58:13,485 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 15:58:13,487 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:10:37,821 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:10:37,824 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: notifications
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 94, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1234, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1421, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: notifications
+[SQL: INSERT INTO notifications (recipient, message, status) VALUES (?, ?, ?)]
+[parameters: ('mily@abc.com', 'API test create notification', 'Pending')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-10-06 16:10:37,831 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 500 Internal Server Error"
+2026-10-06 16:10:37,846 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:10:37,847 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:15:42,756 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:15:42,758 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: notifications
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 2035, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 1316, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 1290, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4353, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 4449, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 465, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 94, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/orm/persistence.py", line 1234, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1421, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/sql/elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/milyverma/PycharmProjects/notification-platform/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: notifications
+[SQL: INSERT INTO notifications (recipient, message, status) VALUES (?, ?, ?)]
+[parameters: ('mily@abc.com', 'API test create notification', 'Pending')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-10-06 16:15:42,762 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 500 Internal Server Error"
+2026-10-06 16:15:42,776 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:15:42,777 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:23:48,179 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:23:48,183 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:23:48,185 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:23:48,186 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:28:16,627 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:28:16,634 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:28:16,659 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:28:16,661 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:30:46,581 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:30:46,587 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:30:46,613 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:30:46,615 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:31:20,928 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:31:20,935 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:31:20,960 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:31:20,962 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:31:46,528 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:31:46,534 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:31:46,538 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:31:46,540 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:32:56,809 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:32:56,816 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:32:56,820 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:32:56,823 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:38:27,988 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:27,995 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:38:27,996 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:27,999 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:38:27,999 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:28,001 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:38:28,026 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:38:28,028 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:38:59,910 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:59,916 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:38:59,918 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:59,920 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:38:59,921 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:38:59,922 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:38:59,948 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:38:59,950 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:40:52,945 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:40:52,952 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:40:52,954 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:40:52,956 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:40:52,957 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:40:52,958 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:40:52,962 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:40:52,964 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:44:10,657 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:44:10,664 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:44:10,665 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:44:10,667 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:44:10,668 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:44:10,670 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:44:10,673 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:44:10,675 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:51:00,188 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:00,195 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:51:00,197 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:00,199 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:51:00,200 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:00,202 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:51:00,204 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:00,205 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:51:00,232 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:51:00,235 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:51:11,767 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:11,774 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:51:11,776 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:11,778 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:51:11,778 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:11,780 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:51:11,781 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:51:11,782 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:51:11,786 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:51:11,788 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:54:30,647 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:54:30,654 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:54:30,655 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:54:30,657 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:54:30,658 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:54:30,659 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:54:30,661 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:54:30,662 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:54:30,663 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:54:30,664 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:54:30,690 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:54:30,692 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 16:55:30,823 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:55:30,829 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:55:30,830 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:55:30,833 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 16:55:30,833 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:55:30,835 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 16:55:30,837 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:55:30,838 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:55:30,839 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 16:55:30,840 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 16:55:30,844 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 16:55:30,846 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 18, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:38:48,717 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:38:48,721 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:38:48,722 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:38:48,723 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:38:48,723 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:38:48,724 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:38:48,725 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:38:48,726 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:38:48,726 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:38:48,727 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:38:48,768 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:38:48,768 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:44:51,156 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:44:51,160 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:44:51,161 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:44:51,162 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:44:51,162 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:44:51,163 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:44:51,164 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:44:51,165 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:44:51,165 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:44:51,166 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:44:51,180 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:44:51,181 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:46:53,989 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:53,993 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:46:53,993 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:53,995 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:46:53,995 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:53,996 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:46:53,997 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:53,997 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:46:53,998 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:53,999 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:46:53,999 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:46:54,000 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:46:54,014 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:46:54,015 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:47:50,913 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,917 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:47:50,918 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,919 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:47:50,919 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,920 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:47:50,921 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,922 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:47:50,922 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,923 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:47:50,924 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:47:50,925 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:47:50,939 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:47:50,940 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:50:11,130 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,133 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:50:11,134 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,135 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:50:11,135 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,136 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:50:11,137 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,138 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:50:11,139 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,139 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:50:11,140 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:50:11,141 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 409 Conflict"
+2026-10-06 17:50:11,144 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:50:11,145 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:55:22,972 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,979 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:55:22,981 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,983 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:55:22,983 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,985 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:55:22,986 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,988 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:55:22,989 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,990 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:55:22,991 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,992 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 409 Conflict"
+2026-10-06 17:55:22,994 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:55:22,995 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 500 Internal Server Error"
+2026-10-06 17:55:22,999 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:55:23,001 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
+2026-10-06 17:57:13,302 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,308 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:57:13,310 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,312 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 201 Created"
+2026-10-06 17:57:13,312 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,314 - INFO - _client.py - HTTP Request: GET http://testserver/notifications "HTTP/1.1 200 OK"
+2026-10-06 17:57:13,315 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,316 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:57:13,317 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,319 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 422 Unprocessable Entity"
+2026-10-06 17:57:13,320 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,321 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 409 Conflict"
+2026-10-06 17:57:13,322 - DEBUG - selector_events.py - Using selector: KqueueSelector
+2026-10-06 17:57:13,324 - INFO - _client.py - HTTP Request: POST http://testserver/notifications "HTTP/1.1 500 Internal Server Error"
+2026-10-06 17:57:13,327 - ERROR - notification_service.py - Notification couldn't be created due to integrity error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.IntegrityError: (builtins.Exception) duplicate key
+[SQL: statement]
+[parameters: 'parameter']
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-10-06 17:57:13,330 - ERROR - notification_service.py - Notification couldn't be created due to an unexpected error!
+Traceback (most recent call last):
+  File "/Users/milyverma/PycharmProjects/notification-platform/app/services/notification_service.py", line 17, in create_notification
+    db.commit()
+    ~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1167, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1171, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/unittest/mock.py", line 1226, in _execute_mock_call
+    raise effect
+sqlalchemy.exc.SQLAlchemyError: database failure
